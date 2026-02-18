@@ -20,7 +20,7 @@ if os.path.exists(css_path):
     local_css(css_path)
 
 st.title("Prescriptive Maintenance Dashboard")
-st.sidebar.image(os.path.join(os.path.dirname(__file__), 'assets', 'logo_its.png'), caption="ITS Surabaya | Pertamina EP", use_column_width=True)
+st.sidebar.image(os.path.join(os.path.dirname(__file__), 'assets', 'logo_its.png'), caption="ITS Surabaya | Pertamina EP", use_container_width=True)
 
 st.sidebar.success("Select a page above.")
 
